@@ -35,7 +35,7 @@
 | Project | What it does |
 |:--------|:-------------|
 | [Zabbix MCP Server](https://github.com/initMAX/zabbix-mcp-server) | Exposes the complete Zabbix API for ChatGPT, Claude, Codex, VS Code, JetBrains and other MCP clients. |
-| [Zabbix AI Skills](https://github.com/initMAX/zabbix-ai-skills) | Provides 35 ready-to-use workflows for common monitoring, maintenance, audit and onboarding tasks. |
+| [Zabbix AI Skills](https://github.com/initMAX/zabbix-ai-skills) | Provides 46 Agent Skills for monitoring, incident history, reports, maintenance, audit and onboarding tasks, for Claude Code, Codex, Copilot and Gemini CLI. |
 | [Zabbix Templates](https://github.com/initMAX/Zabbix-Templates) | Collects production-ready templates for infrastructure, applications, networking and security monitoring. |
 
 <br><br>
@@ -85,7 +85,7 @@ Public product repositories clearly state whether they contain open-source code 
 | Project | Description | Editions |
 |:--------|:------------|:---------|
 | [Zabbix MCP Server](https://github.com/initMAX/zabbix-mcp-server) | Complete Zabbix API coverage for any MCP-compatible AI assistant. | <img src="./FREE.png" height="20"> |
-| [Zabbix AI Skills](https://github.com/initMAX/zabbix-ai-skills) | 35 ready-to-use AI workflows - maintenance, host onboarding, template upgrades, audits, anomaly detection and more. | <img src="./FREE.png" height="20"> |
+| [Zabbix AI Skills](https://github.com/initMAX/zabbix-ai-skills) | 46 Agent Skills for AI assistants - status, incident history, reports, maintenance, host onboarding, template upgrades, audits and more. | <img src="./FREE.png" height="20"> |
 | [Zabbix Templates](https://github.com/initMAX/Zabbix-Templates) | Curated free Zabbix templates for servers, applications, networks, security and media types. | <img src="./FREE.png" height="20"> |
 | [AI Preprocessing Assistant](https://github.com/initMAX/Zabbix-UI-Modules-AI-Preprocessing-Assistant) | AI assistant for preprocessing configuration. | <img src="./PRO.png" height="20"> |
 | [AI Problem Diagnostics Assistant](https://github.com/initMAX/Zabbix-UI-Modules-AI-Problem-Diagnostics-Assistant) | AI assistant that analyzes hosts, items, and events to help identify and resolve issues. | <img src="./PRO.png" height="20"> |
