@@ -98,7 +98,7 @@ Public product repositories clearly state whether they contain open-source code 
 | [Structured Dashboards](https://github.com/initMAX/Zabbix-UI-Modules-Structured-dashboards) | Organize dashboards in a structured way. | <img src="./FREE.png" height="20"> |
 | [User Filter Manager](https://github.com/initMAX/Zabbix-UI-Modules-User-filter-manager) | Manage user filters more efficiently. | <img src="./FREE.png" height="20"> |
 | [uxMAX](https://github.com/initMAX/Zabbix-UI-Modules-uxMAX) | Advanced UI tweaks for clarity and ergonomics. | <img src="./FREE.png" height="20"> |
-| [chataimax](https://github.com/initMAX/Zabbix-UI-Widgets-chataimax) | Chat with AI models directly on a Zabbix dashboard. | <img src="./FREE.png" height="20"><br><img src="./PRO.png" height="20"> |
+| [chataiMAX](https://github.com/initMAX/Zabbix-UI-Widgets-chataiMAX) | Chat with AI models directly on a Zabbix dashboard. | <img src="./FREE.png" height="20"><br><img src="./PRO.png" height="20"> |
 | [chessMAX](https://github.com/initMAX/Zabbix-UI-Widgets-chessMAX) | Chess on the Zabbix dashboard - play against the built-in engine, a colleague on another dashboard, or two players at one screen. | <img src="./FREE.png" height="20"> |
 | [Enhanced Problems](https://github.com/initMAX/Zabbix-UI-Widgets-Enhanced-Problems) | Improved **Problems** view: multiselect, bulk actions, extra columns. | <img src="./FREE.png" height="20"> |
 | [gaugeMAX](https://github.com/initMAX/Zabbix-UI-Widgets-gaugeMAX) | Extended **Gauge** widget with historical overlay. | <img src="./FREE.png" height="20"><br><img src="./PRO.png" height="20"> |
