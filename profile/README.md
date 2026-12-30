@@ -95,6 +95,7 @@ Public product repositories clearly state whether they contain open-source code 
 | [inventoryMAX](https://github.com/initMAX/Zabbix-UI-Modules-inventoryMAX) | Enhanced inventory management for Zabbix. | <img src="./PRO.png" height="20"> |
 | [Message of the Day](https://github.com/initMAX/Zabbix-UI-Modules-Message-of-the-Day) | MOTD banner to announce important actions or news. | <img src="./FREE.png" height="20"><br><img src="./PRO.png" height="20"> |
 | [permissionsMAX](https://github.com/initMAX/Zabbix-UI-Modules-permissionsMAX) | Compare and edit host group permissions in Zabbix. PRO adds user access reports, API token audits and CSV export. | <img src="./FREE.png" height="20"><br><img src="./PRO.png" height="20"> |
+| [servicesMAX](https://github.com/initMAX/Zabbix-UI-Modules-servicesMAX) | Build service hierarchies with the Service Wizard and monitor dependencies and SLA history with Tree and Timeline. | <img src="./PRO.png" height="20"> |
 | [Sortable Latest Data](https://github.com/initMAX/Zabbix-UI-Modules-Sortable-latest-data) | Module that can sort data by the last value. | <img src="./FREE.png" height="20"> |
 | [Structured Dashboards](https://github.com/initMAX/Zabbix-UI-Modules-Structured-dashboards) | Organize dashboards in a structured way. | <img src="./FREE.png" height="20"> |
 | [User Filter Manager](https://github.com/initMAX/Zabbix-UI-Modules-User-filter-manager) | Manage user filters more efficiently. | <img src="./FREE.png" height="20"> |
