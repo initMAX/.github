@@ -114,7 +114,7 @@ Public product repositories clearly state whether they contain open-source code 
 | [tetrisMAX](https://github.com/initMAX/Zabbix-UI-Widgets-tetrisMAX) | Classic *Tetris* game widget for your dashboard. | <img src="./FREE.png" height="20"> |
 | [Rebranding skeleton](https://github.com/initMAX/Zabbix-UI-Rebranding-skeleton) | Example of re-branding the Zabbix front-end (logos, colours, `brand.conf.php`). | <img src="./FREE.png" height="20"> |
 | [My Module](https://github.com/initMAX/Zabbix-UI-Modules-My-Module) | Minimal skeleton to kick-start your own module. | <img src="./FREE.png" height="20"> |
-| [Topology Map Editor](https://github.com/initMAX/Zabbix-UI-Widgets-Topology-Map-Editor) | Create and edit network topology maps directly on a Zabbix dashboard. | <img src="./FREE.png" height="20"><br><img src="./PRO.png" height="20"> |
+| [mapMAX](https://github.com/initMAX/Zabbix-UI-Widgets-Topology-Map-Editor) | Build network maps on Zabbix dashboards. PRO adds LLDP/CDP discovery and live traffic on links. | <img src="./FREE.png" height="20"><br><img src="./PRO.png" height="20"> |
 
 ### Archived or moved repositories
 
