@@ -104,6 +104,7 @@ Public product repositories clearly state whether they contain open-source code 
 | [Enhanced Problems](https://github.com/initMAX/Zabbix-UI-Widgets-Enhanced-Problems) | Improved **Problems** view: multiselect, bulk actions, extra columns. | <img src="./FREE.png" height="20"> |
 | [gaugeMAX](https://github.com/initMAX/Zabbix-UI-Widgets-gaugeMAX) | Extended **Gauge** widget with historical overlay. | <img src="./FREE.png" height="20"><br><img src="./PRO.png" height="20"> |
 | [headerMAX](https://github.com/initMAX/Zabbix-UI-Widgets-headerMAX) | Flexible rich-text header with buttons for dashboards. | <img src="./FREE.png" height="20"><br><img src="./PRO.png" height="20"> |
+| [heatmapMAX](https://github.com/initMAX/Zabbix-UI-Widgets-heatmapMAX) | Compare item values and problem events by hour, day or week with calendars, heatmaps and histograms. | <img src="./PRO.png" height="20"> |
 | [itemMAX](https://github.com/initMAX/Zabbix-UI-Widgets-itemMAX) | Adds a history graph to the **Item Value** widget. | <img src="./FREE.png" height="20"><br><img src="./PRO.png" height="20"> |
 | [matrixMAX](https://github.com/initMAX/Zabbix-UI-Widgets-matrixMAX) | Matrix-style widget for Zabbix dashboards. | <img src="./PRO.png" height="20"> |
 | [mineMAX game](https://github.com/initMAX/Zabbix-UI-Widgets-mineMAX-game) | Classic *Minesweeper* - right inside your dashboard. | <img src="./FREE.png" height="20"> |
