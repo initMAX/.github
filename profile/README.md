@@ -123,8 +123,8 @@ Public product repositories clearly state whether they contain open-source code 
 
 | Project | Description | Editions |
 |:--------|:------------|:---------|
-| <s>[Multiple website certificates](https://github.com/initMAX/multiple-website-certificate-by-zabbix-agent-2)</s> | <s>Bulk TLS/SSL expiry checks using only Zabbix Agent 2.</s> | <img src="./FREE.png" height="20"> |
 | <s>[LinkedIn followers](https://github.com/initMAX/Zabbix-Items-LinkedIn-Followers)</s> | <s>Track LinkedIn-follower count without the official API.</s> | <img src="./FREE.png" height="20"> |
+| <s>[Multiple website certificates](https://github.com/initMAX/multiple-website-certificate-by-zabbix-agent-2)</s> | <s>Bulk TLS/SSL expiry checks using only Zabbix Agent 2.</s> | <img src="./FREE.png" height="20"> |
 
 ## Our values
 
