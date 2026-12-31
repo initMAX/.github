@@ -84,40 +84,40 @@ Public product repositories clearly state whether they contain open-source code 
 
 | Project | Description | Editions |
 |:--------|:------------|:---------|
-| [Zabbix MCP Server](https://github.com/initMAX/zabbix-mcp-server) | Complete Zabbix API coverage for any MCP-compatible AI assistant. | <img src="./FREE.png" height="20"> |
-| [Zabbix AI Skills](https://github.com/initMAX/zabbix-ai-skills) | 46 Agent Skills for AI assistants - status, incident history, reports, maintenance, host onboarding, template upgrades, audits and more. | <img src="./FREE.png" height="20"> |
-| [Zabbix Templates](https://github.com/initMAX/Zabbix-Templates) | Curated free Zabbix templates for servers, applications, networks, security and media types. | <img src="./FREE.png" height="20"> |
 | [AI Preprocessing Assistant](https://github.com/initMAX/Zabbix-UI-Modules-AI-Preprocessing-Assistant) | AI assistant for preprocessing configuration. | <img src="./PRO.png" height="20"> |
 | [AI Problem Diagnostics Assistant](https://github.com/initMAX/Zabbix-UI-Modules-AI-Problem-Diagnostics-Assistant) | AI assistant that analyzes hosts, items, and events to help identify and resolve issues. | <img src="./PRO.png" height="20"> |
-| [Compact Dashboard](https://github.com/initMAX/Zabbix-UI-Modules-Compact-Dashboard) | Removes padding between widgets - every pixel counts. | <img src="./FREE.png" height="20"> |
-| [Custom Menu Buttons](https://github.com/initMAX/Zabbix-UI-Modules-Custom-Menu-Buttons) | Extend the navigation menu by adding custom buttons with links to user-defined URLs. | <img src="./PRO.png" height="20"> |
-| [Hide Widget Header](https://github.com/initMAX/Zabbix-UI-Modules-Hide-widget-header) | Shows the widget header only on hover (edit mode). | <img src="./FREE.png" height="20"> |
-| [inventoryMAX](https://github.com/initMAX/Zabbix-UI-Modules-inventoryMAX) | Enhanced inventory management for Zabbix. | <img src="./PRO.png" height="20"> |
-| [Message of the Day](https://github.com/initMAX/Zabbix-UI-Modules-Message-of-the-Day) | MOTD banner to announce important actions or news. | <img src="./FREE.png" height="20"><br><img src="./PRO.png" height="20"> |
-| [permissionsMAX](https://github.com/initMAX/Zabbix-UI-Modules-permissionsMAX) | Compare and edit host group permissions in Zabbix. PRO adds user access reports, API token audits and CSV export. | <img src="./FREE.png" height="20"><br><img src="./PRO.png" height="20"> |
-| [problemsMAX](https://github.com/initMAX/Zabbix-UI-Modules-problemsMAX) | Add searchable columns, CSV export and help desk tickets to Zabbix Problems. | <img src="./PRO.png" height="20"> |
-| [servicesMAX](https://github.com/initMAX/Zabbix-UI-Modules-servicesMAX) | Build service hierarchies with the Service Wizard and monitor dependencies and SLA history with Tree and Timeline. | <img src="./PRO.png" height="20"> |
-| [Sortable Latest Data](https://github.com/initMAX/Zabbix-UI-Modules-Sortable-latest-data) | Module that can sort data by the last value. | <img src="./FREE.png" height="20"> |
-| [Structured Dashboards](https://github.com/initMAX/Zabbix-UI-Modules-Structured-dashboards) | Organize dashboards in a structured way. | <img src="./FREE.png" height="20"> |
-| [User Filter Manager](https://github.com/initMAX/Zabbix-UI-Modules-User-filter-manager) | Manage user filters more efficiently. | <img src="./FREE.png" height="20"> |
-| [uxMAX](https://github.com/initMAX/Zabbix-UI-Modules-uxMAX) | Advanced UI tweaks for clarity and ergonomics. | <img src="./FREE.png" height="20"> |
 | [chataiMAX](https://github.com/initMAX/Zabbix-UI-Widgets-chataiMAX) | Chat with AI models directly on a Zabbix dashboard. | <img src="./FREE.png" height="20"><br><img src="./PRO.png" height="20"> |
 | [chessMAX](https://github.com/initMAX/Zabbix-UI-Widgets-chessMAX) | Chess on the Zabbix dashboard - play against the built-in engine, a colleague on another dashboard, or two players at one screen. | <img src="./FREE.png" height="20"> |
+| [Compact Dashboard](https://github.com/initMAX/Zabbix-UI-Modules-Compact-Dashboard) | Removes padding between widgets - every pixel counts. | <img src="./FREE.png" height="20"> |
+| [Custom Menu Buttons](https://github.com/initMAX/Zabbix-UI-Modules-Custom-Menu-Buttons) | Extend the navigation menu by adding custom buttons with links to user-defined URLs. | <img src="./PRO.png" height="20"> |
 | [Enhanced Problems](https://github.com/initMAX/Zabbix-UI-Widgets-Enhanced-Problems) | Improved **Problems** view: multiselect, bulk actions, extra columns. | <img src="./FREE.png" height="20"> |
 | [gaugeMAX](https://github.com/initMAX/Zabbix-UI-Widgets-gaugeMAX) | Extended **Gauge** widget with historical overlay. | <img src="./FREE.png" height="20"><br><img src="./PRO.png" height="20"> |
 | [headerMAX](https://github.com/initMAX/Zabbix-UI-Widgets-headerMAX) | Flexible rich-text header with buttons for dashboards. | <img src="./FREE.png" height="20"><br><img src="./PRO.png" height="20"> |
 | [heatmapMAX](https://github.com/initMAX/Zabbix-UI-Widgets-heatmapMAX) | Compare item values and problem events by hour, day or week with calendars, heatmaps and histograms. | <img src="./PRO.png" height="20"> |
+| [Hide Widget Header](https://github.com/initMAX/Zabbix-UI-Modules-Hide-widget-header) | Shows the widget header only on hover (edit mode). | <img src="./FREE.png" height="20"> |
+| [inventoryMAX](https://github.com/initMAX/Zabbix-UI-Modules-inventoryMAX) | Enhanced inventory management for Zabbix. | <img src="./PRO.png" height="20"> |
 | [itemMAX](https://github.com/initMAX/Zabbix-UI-Widgets-itemMAX) | Adds a history graph to the **Item Value** widget. | <img src="./FREE.png" height="20"><br><img src="./PRO.png" height="20"> |
+| [mapMAX](https://github.com/initMAX/Zabbix-UI-Widgets-Topology-Map-Editor) | Build network maps on Zabbix dashboards. PRO adds LLDP/CDP discovery and live traffic on links. | <img src="./FREE.png" height="20"><br><img src="./PRO.png" height="20"> |
 | [matrixMAX](https://github.com/initMAX/Zabbix-UI-Widgets-matrixMAX) | Matrix-style widget for Zabbix dashboards. | <img src="./PRO.png" height="20"> |
+| [Message of the Day](https://github.com/initMAX/Zabbix-UI-Modules-Message-of-the-Day) | MOTD banner to announce important actions or news. | <img src="./FREE.png" height="20"><br><img src="./PRO.png" height="20"> |
 | [mineMAX game](https://github.com/initMAX/Zabbix-UI-Widgets-mineMAX-game) | Classic *Minesweeper* - right inside your dashboard. | <img src="./FREE.png" height="20"> |
+| [My Module](https://github.com/initMAX/Zabbix-UI-Modules-My-Module) | Minimal skeleton to kick-start your own module. | <img src="./FREE.png" height="20"> |
 | [navigatorMAX](https://github.com/initMAX/Zabbix-UI-Widgets-navigatorMAX) | Dashboard navigation for Zabbix with page links, live host problem colours and counts. PRO adds host groups, custom URLs, per-tile filters and shared presets. | <img src="./FREE.png" height="20"><br><img src="./PRO.png" height="20"> |
+| [permissionsMAX](https://github.com/initMAX/Zabbix-UI-Modules-permissionsMAX) | Compare and edit host group permissions in Zabbix. PRO adds user access reports, API token audits and CSV export. | <img src="./FREE.png" height="20"><br><img src="./PRO.png" height="20"> |
 | [problemsbysvMAX](https://github.com/initMAX/Zabbix-UI-Widgets-problemsbysvMAX) | Readable Problems by severity view with empty-cell hiding and configurable counters. | <img src="./FREE.png" height="20"> |
+| [problemsMAX](https://github.com/initMAX/Zabbix-UI-Modules-problemsMAX) | Add searchable columns, CSV export and help desk tickets to Zabbix Problems. | <img src="./PRO.png" height="20"> |
+| [Rebranding skeleton](https://github.com/initMAX/Zabbix-UI-Rebranding-skeleton) | Example of re-branding the Zabbix front-end (logos, colours, `brand.conf.php`). | <img src="./FREE.png" height="20"> |
+| [servicesMAX](https://github.com/initMAX/Zabbix-UI-Modules-servicesMAX) | Build service hierarchies with the Service Wizard and monitor dependencies and SLA history with Tree and Timeline. | <img src="./PRO.png" height="20"> |
 | [sokobanMAX](https://github.com/initMAX/Zabbix-UI-Widgets-sokobanMAX) | Classic Sokoban puzzle game in a Zabbix dashboard widget, with 50 solvable levels and a Hall of Fame. | <img src="./FREE.png" height="20"> |
+| [Sortable Latest Data](https://github.com/initMAX/Zabbix-UI-Modules-Sortable-latest-data) | Module that can sort data by the last value. | <img src="./FREE.png" height="20"> |
+| [Structured Dashboards](https://github.com/initMAX/Zabbix-UI-Modules-Structured-dashboards) | Organize dashboards in a structured way. | <img src="./FREE.png" height="20"> |
 | [switchMAX](https://github.com/initMAX/Zabbix-UI-Widgets-switchMAX) | Monitor switch ports, RX/TX traffic and active problems in Zabbix. PRO adds 19 hardware layouts, in-port graphs and a panel designer. | <img src="./FREE.png" height="20"><br><img src="./PRO.png" height="20"> |
 | [tetrisMAX](https://github.com/initMAX/Zabbix-UI-Widgets-tetrisMAX) | Classic *Tetris* game widget for your dashboard. | <img src="./FREE.png" height="20"> |
-| [Rebranding skeleton](https://github.com/initMAX/Zabbix-UI-Rebranding-skeleton) | Example of re-branding the Zabbix front-end (logos, colours, `brand.conf.php`). | <img src="./FREE.png" height="20"> |
-| [My Module](https://github.com/initMAX/Zabbix-UI-Modules-My-Module) | Minimal skeleton to kick-start your own module. | <img src="./FREE.png" height="20"> |
-| [mapMAX](https://github.com/initMAX/Zabbix-UI-Widgets-Topology-Map-Editor) | Build network maps on Zabbix dashboards. PRO adds LLDP/CDP discovery and live traffic on links. | <img src="./FREE.png" height="20"><br><img src="./PRO.png" height="20"> |
+| [User Filter Manager](https://github.com/initMAX/Zabbix-UI-Modules-User-filter-manager) | Manage user filters more efficiently. | <img src="./FREE.png" height="20"> |
+| [uxMAX](https://github.com/initMAX/Zabbix-UI-Modules-uxMAX) | Advanced UI tweaks for clarity and ergonomics. | <img src="./FREE.png" height="20"> |
+| [Zabbix AI Skills](https://github.com/initMAX/zabbix-ai-skills) | 46 Agent Skills for AI assistants - status, incident history, reports, maintenance, host onboarding, template upgrades, audits and more. | <img src="./FREE.png" height="20"> |
+| [Zabbix MCP Server](https://github.com/initMAX/zabbix-mcp-server) | Complete Zabbix API coverage for any MCP-compatible AI assistant. | <img src="./FREE.png" height="20"> |
+| [Zabbix Templates](https://github.com/initMAX/Zabbix-Templates) | Curated free Zabbix templates for servers, applications, networks, security and media types. | <img src="./FREE.png" height="20"> |
 
 ### Archived or moved repositories
 
